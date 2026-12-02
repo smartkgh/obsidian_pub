@@ -15,13 +15,14 @@ updated: "2026-11-26"
 | 폴더 | 상태 | 요약 |
 |---|---|---|
 | `outputs/2026-11-26-이력서-경력기술서/` | done (⑤ 최종 DOCX 생성 완료) | 이력서·경력기술서 역순 연대기식·경력기술서 혼합형 3종 최종 DOCX |
-| `outputs/2026-11-이력서-경력기술서-claude/` | done (⑤ 최종 DOCX 3종 — `~/my_projects/my_carrer/claude/`에도 저장) | 같은 요청의 Claude 독립 작성본 (비교용), 확인 사항 모두 해결 |
+| `outputs/2026-11-이력서-경력기술서-claude/` | done (final-v1 3종 + 정리1 반영 final-v2: 이력서·혼합형 — `~/my_projects/my_carrer/claude/`에도 저장) | 같은 요청의 Claude 독립 작성본 (비교용), 확인 사항 모두 해결 |
 
 ## Sources (자료별 요약)
 - [[my-이력서-상세경력기술서-자기소개서]] — 2000~2013 기존 이력서·상세경력기술서·자기소개서 (`raw/assets/my_이력서+상세경력기술서+자기소개서.doc`)
 - [[my-job-history-skplanet-입사설명용]] — SK 플래닛 입사 시 Job History 발표자료 (`raw/assets/my_Job History_강기훈_skPlanet입사시 설명용.pptx`)
 - [[my-skplanet-업무히스토리-1]] — SK 플래닛 Syrup Wallet Android 배포 히스토리 1 (2014.07~2022.12) (`raw/assets/my_skplanet_업무히스토리1.pdf`)
 - [[my-skplanet-업무히스토리-2]] — SK 플래닛 Syrup App AOS·iOS 배포 히스토리 2 (2023.01~2026.09) (`raw/assets/my_skplanet_업무히스토리2.pdf`)
+- [[정리1-사용자-수정본]] — 사용자가 직접 다듬은 이력서·혼합형 경력기술서·사진, 이후 결과물의 최우선 기준 (`raw/assets/정리1/`)
 - [[양식-이력서-1]] — 잡코리아형 표준 이력서 DOCX 양식 (`raw/assets/이력서양식1.docx`)
 - [[양식-경력기술서-역순연대기식]] — 서치라이트 역순 연대기식 경력기술서 DOCX 양식 (`raw/assets/경력기술서 양식 - 역순 연대기식 (서치라이트).docx`)
 - [[양식-경력기술서-혼합형]] — 서치라이트 혼합형 경력기술서 DOCX 양식 (`raw/assets/경력기술서 양식 - 혼합형 (서치라이트)의 사본.docx`)
