@@ -29,10 +29,10 @@ updated: 2026-12-09
 - [[데이터-모델]] — 테이블, 상태, 엑셀 열
 
 ## Decisions
-- [[ADR-0001-OCR-엔진-구성]] — PaddleOCR 기본 + Mac Vision 보조 (proposed)
-- [[ADR-0002-책등-단위-분리]] — 글자 상자 x 군집 (proposed)
-- [[ADR-0003-중복-판정과-반영-시점]] — 3단계 판정 + 시리즈 보호, 확정 후 반영 (proposed)
-- [[ADR-0004-기술-스택과-확장-구조]] — FastAPI, SQLAlchemy, DB 대기열, 빌드 없는 화면 (proposed)
+- [[ADR-0001-OCR-엔진-구성]] — PaddleOCR 기본 + Mac Vision 보조
+- [[ADR-0002-책등-단위-분리]] — 글자 상자 x 군집
+- [[ADR-0003-중복-판정과-반영-시점]] — 3단계 판정 + 시리즈 보호, 확정 후 반영
+- [[ADR-0004-기술-스택과-확장-구조]] — FastAPI, SQLAlchemy, DB 대기열, 빌드 없는 화면
 
 ## Modules
 

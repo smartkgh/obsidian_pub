@@ -1,7 +1,7 @@
 ---
 type: plan
 title: v1 계획
-status: draft
+status: in-progress
 version: v1
 tags: []
 related:
@@ -58,4 +58,4 @@ Mac에서 localhost로 실행하는 FastAPI 웹 앱을 만든다. 사진을 여�
 | Vision은 Mac 전용이라 서버에서는 정확도가 떨어진다 | 인터넷 확장 때 품질 저하 | v1 범위 밖으로 기록하고 v2 후보로 남긴다 |
 
 ## 승인
-- [ ] 사용자 승인 (날짜: )
+- [x] 사용자 승인 (날짜: 2026-12-09)

@@ -33,3 +33,7 @@ title: Log
 ## [2026-12-09] design | PostgreSQL 검증 연기, 작업 일시 중단
 - 변경: versions/v1/test-plan.md (TEST-13), decisions/ADR-0004, overview.md("다음에 이어서 할 일")
 - 메모: 사용자 결정으로 PostgreSQL 실제 검증은 인터넷 확장 때 한다. 사용자가 퇴근해서 작업을 멈췄다. ② 설계는 아직 승인 전이다.
+
+## [2026-12-09] design | v1 설계 승인
+- 변경: versions/v1/plan.md (승인 체크), decisions/ADR-0001~0004 (accepted), architecture/* (승인 표시), index.md
+- 메모: 사용자가 설계를 승인했다. 노트북을 켜 둔 채 퇴근하는 동안 ③ 개발 1~3단계(책 단위 인식률 측정)까지 진행하고, 목표에 못 미치면 멈추고 기록하기로 했다.

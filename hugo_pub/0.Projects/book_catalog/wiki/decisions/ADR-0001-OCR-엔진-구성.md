@@ -1,7 +1,7 @@
 ---
 type: decision
 title: ADR-0001 OCR 엔진 구성
-status: proposed
+status: accepted
 version: v1
 tags:
   - ocr
