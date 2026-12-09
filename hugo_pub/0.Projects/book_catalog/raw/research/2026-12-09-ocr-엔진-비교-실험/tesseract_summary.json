@@ -1,0 +1,374 @@
+{
+ "engine": "tesseract",
+ "photos": {
+  "001": {
+   "sec": 12.7,
+   "hit": 1,
+   "n": 14,
+   "rows": [
+    {
+     "title": "엘리트 세습",
+     "score": 60.0,
+     "hit": false
+    },
+    {
+     "title": "어른의 문답법",
+     "score": 33.3,
+     "hit": false
+    },
+    {
+     "title": "성공하는 사람들의 7가지 습관",
+     "score": 61.5,
+     "hit": false
+    },
+    {
+     "title": "질문이 답이 되는 순간",
+     "score": 55.6,
+     "hit": false
+    },
+    {
+     "title": "아주 작은 습관의 힘",
+     "score": 87.5,
+     "hit": true
+    },
+    {
+     "title": "핑",
+     "score": 0.0,
+     "hit": false
+    },
+    {
+     "title": "기획자의 습관",
+     "score": 33.3,
+     "hit": false
+    },
+    {
+     "title": "일상기술연구소",
+     "score": 28.6,
+     "hit": false
+    },
+    {
+     "title": "아이웰",
+     "score": 66.7,
+     "hit": false
+    },
+    {
+     "title": "왜 자본주의가 문제일까",
+     "score": 30.0,
+     "hit": false
+    },
+    {
+     "title": "그들이 말하지 않는 23가지",
+     "score": 41.7,
+     "hit": false
+    },
+    {
+     "title": "사피엔스",
+     "score": 25.0,
+     "hit": false
+    },
+    {
+     "title": "문과 남자의 과학 공부",
+     "score": 55.6,
+     "hit": false
+    },
+    {
+     "title": "외로움을 소비하는 사회",
+     "score": 50.0,
+     "hit": false
+    }
+   ]
+  },
+  "002": {
+   "sec": 10.7,
+   "hit": 2,
+   "n": 18,
+   "rows": [
+    {
+     "title": "책방단",
+     "score": 33.3,
+     "hit": false
+    },
+    {
+     "title": "한편 2: 인플루언서",
+     "score": 25.0,
+     "hit": false
+    },
+    {
+     "title": "처음부터 잘 쓰는 사람은 없습니다",
+     "score": 50.0,
+     "hit": false
+    },
+    {
+     "title": "우리 아이 진짜 독서",
+     "score": 37.5,
+     "hit": false
+    },
+    {
+     "title": "서평 글쓰기 특강",
+     "score": 71.4,
+     "hit": false
+    },
+    {
+     "title": "살아갈 날들을 위한 공부",
+     "score": 90.0,
+     "hit": true
+    },
+    {
+     "title": "인문학으로 콩갈다",
+     "score": 87.5,
+     "hit": true
+    },
+    {
+     "title": "유시민의 글쓰기 특강",
+     "score": 55.6,
+     "hit": false
+    },
+    {
+     "title": "하버드 글쓰기 강의",
+     "score": 50.0,
+     "hit": false
+    },
+    {
+     "title": "무엇이든 쓰게 된다",
+     "score": 25.0,
+     "hit": false
+    },
+    {
+     "title": "뼛속까지 내려가서 써라",
+     "score": 40.0,
+     "hit": false
+    },
+    {
+     "title": "지적인 어른을 위한 최소한의 교양상식",
+     "score": 25.0,
+     "hit": false
+    },
+    {
+     "title": "하녀",
+     "score": 50.0,
+     "hit": false
+    },
+    {
+     "title": "우리는 독서모임에서 읽기, 쓰기, 책쓰기를 합니다",
+     "score": 21.4,
+     "hit": false
+    },
+    {
+     "title": "바람이 분다 살아야겠다",
+     "score": 30.0,
+     "hit": false
+    },
+    {
+     "title": "일머리 문해력",
+     "score": 50.0,
+     "hit": false
+    },
+    {
+     "title": "인문고전강의",
+     "score": 33.3,
+     "hit": false
+    },
+    {
+     "title": "자기 결정",
+     "score": 50.0,
+     "hit": false
+    }
+   ]
+  },
+  "003": {
+   "sec": 14.1,
+   "hit": 3,
+   "n": 21,
+   "rows": [
+    {
+     "title": "원씽",
+     "score": 50.0,
+     "hit": false
+    },
+    {
+     "title": "열린 인문학 강의",
+     "score": 42.9,
+     "hit": false
+    },
+    {
+     "title": "인문고전강의",
+     "score": 33.3,
+     "hit": false
+    },
+    {
+     "title": "자기 결정",
+     "score": 50.0,
+     "hit": false
+    },
+    {
+     "title": "10대에게 권하는 인문학",
+     "score": 54.5,
+     "hit": false
+    },
+    {
+     "title": "공부는 정의로 나아가는 문이다",
+     "score": 46.2,
+     "hit": false
+    },
+    {
+     "title": "세상에서 가장 쉬운 철학책",
+     "score": 54.5,
+     "hit": false
+    },
+    {
+     "title": "처음 하는 철학 공부",
+     "score": 75.0,
+     "hit": false
+    },
+    {
+     "title": "청소년에게 알려주는 인문학 미래 경쟁력",
+     "score": 70.6,
+     "hit": false
+    },
+    {
+     "title": "한번 읽으면 절대로 잊지 않는 심리학 공부",
+     "score": 76.5,
+     "hit": false
+    },
+    {
+     "title": "정의란 무엇인가",
+     "score": 100.0,
+     "hit": true
+    },
+    {
+     "title": "인문학은 자유다",
+     "score": 100.0,
+     "hit": true
+    },
+    {
+     "title": "능력주의와 불평등",
+     "score": 25.0,
+     "hit": false
+    },
+    {
+     "title": "칼 마르크스, 자본주의를 말하다",
+     "score": 38.5,
+     "hit": false
+    },
+    {
+     "title": "애덤 스미스, 더불어 잘 사는 세상을 꿈꾸다",
+     "score": 17.6,
+     "hit": false
+    },
+    {
+     "title": "숨은 신을 찾아서",
+     "score": 100.0,
+     "hit": true
+    },
+    {
+     "title": "시대예보",
+     "score": 50.0,
+     "hit": false
+    },
+    {
+     "title": "쇼펜하우어 아포리즘",
+     "score": 44.4,
+     "hit": false
+    },
+    {
+     "title": "실격당한 자들을 위한 변론",
+     "score": 36.4,
+     "hit": false
+    },
+    {
+     "title": "동화 넘어 인문학",
+     "score": 42.9,
+     "hit": false
+    },
+    {
+     "title": "나의 글로 세상을 1밀리미터라도 바꿀 수 있다면",
+     "score": 20.0,
+     "hit": false
+    }
+   ]
+  },
+  "004": {
+   "sec": 11.0,
+   "hit": 3,
+   "n": 14,
+   "rows": [
+    {
+     "title": "시대예보: 핵개인의 시대",
+     "score": 70.0,
+     "hit": false
+    },
+    {
+     "title": "시대예보: 경량문명의 탄생",
+     "score": 100.0,
+     "hit": true
+    },
+    {
+     "title": "쇼펜하우어 아포리즘",
+     "score": 55.6,
+     "hit": false
+    },
+    {
+     "title": "실격당한 자들을 위한 변론",
+     "score": 100.0,
+     "hit": true
+    },
+    {
+     "title": "동화 넘어 인문학",
+     "score": 57.1,
+     "hit": false
+    },
+    {
+     "title": "나의 글로 세상을 1밀리미터라도 바꿀 수 있다면",
+     "score": 90.0,
+     "hit": true
+    },
+    {
+     "title": "친애하는 나의 민원인",
+     "score": 77.8,
+     "hit": false
+    },
+    {
+     "title": "시간 쇼핑",
+     "score": 25.0,
+     "hit": false
+    },
+    {
+     "title": "고립의 시대",
+     "score": 60.0,
+     "hit": false
+    },
+    {
+     "title": "소유냐 존재냐",
+     "score": 16.7,
+     "hit": false
+    },
+    {
+     "title": "도덕을 위한 철학 통조림: 달콤한 맛",
+     "score": 21.4,
+     "hit": false
+    },
+    {
+     "title": "지식을 위한 철학 통조림: 담백한 맛",
+     "score": 21.4,
+     "hit": false
+    },
+    {
+     "title": "도덕을 위한 철학 통조림: 매콤한 맛",
+     "score": 21.4,
+     "hit": false
+    },
+    {
+     "title": "지식을 위한 철학 통조림: 고소한 맛",
+     "score": 21.4,
+     "hit": false
+    }
+   ]
+  }
+ },
+ "total": {
+  "hit": 9,
+  "n": 67,
+  "rate": 13.4,
+  "sec": 48.6
+ }
+}

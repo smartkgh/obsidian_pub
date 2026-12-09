@@ -21,3 +21,7 @@ title: Log
 ## [2026-12-09] requirements | v1 요구사항 승인
 - 변경: wiki/versions/v1/requirements.md (REQ-001 수용 기준 보강: 최소 20장, 진행 표시, 실패 격리 / status done)
 - 메모: 사용자가 승인했다. REQ-005 "중복 횟수" 해석도 확인했다. ① 조사 단계를 시작한다.
+
+## [2026-12-09] research | 무료 OCR 엔진 비교 실험
+- 변경: raw/research/2026-12-09-ocr-엔진-비교-실험/ (원본), wiki/research/OCR-엔진-비교.md, wiki/research/표본-사진-정답-목록.md, wiki/concepts/책등-글자-방향.md, index.md, overview.md
+- 메모: 제목 인식률은 Vision 76.1%, PaddleOCR 71.6%, EasyOCR 17.9%, Tesseract 13.4%였고, Vision과 PaddleOCR을 합치면 80.6%다. 이 점수는 책 단위 분리 전의 상한값이다. paddlepaddle 3.0에서는 실패해서 3.3.1로 올렸다. 정답표 `?` 항목은 사용자 확인이 필요하다.
