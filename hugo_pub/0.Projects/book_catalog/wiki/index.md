@@ -14,7 +14,7 @@ updated: 2026-12-09
 ## Versions
 | 버전 | 상태 | 요약 |
 |---|---|---|
-| v1 | draft | 책장 사진 → OCR → 중복 필터 → 엑셀 웹 도구. [[versions/v1/requirements\|요구사항]] · [[versions/v1/plan\|계획]] · [[versions/v1/test-plan\|검증 계획]] |
+| v1 | in-progress | 책장 사진 → OCR → 중복 필터 → 엑셀 웹 도구. [[versions/v1/requirements\|요구사항]] · [[versions/v1/plan\|계획]] · [[versions/v1/test-plan\|검증 계획]] · [[versions/v1/tasks\|작업 목록]] |
 
 ## Research
 - [[OCR-엔진-비교]] — 무료 OCR 4종 표본 비교 (Vision 76%, Paddle 72%, 합치면 81%)
@@ -35,5 +35,7 @@ updated: 2026-12-09
 - [[ADR-0004-기술-스택과-확장-구조]] — FastAPI, SQLAlchemy, DB 대기열, 빌드 없는 화면
 
 ## Modules
+- [[ocr-엔진]] — PaddleOCR·Vision 엔진 구현
+- [[인식-파이프라인-모듈]] — 사진 → 책 후보 행 (현재 72.7%)
 
 ## Queries

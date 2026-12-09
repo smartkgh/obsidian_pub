@@ -37,3 +37,7 @@ title: Log
 ## [2026-12-09] design | v1 설계 승인
 - 변경: versions/v1/plan.md (승인 체크), decisions/ADR-0001~0004 (accepted), architecture/* (승인 표시), index.md
 - 메모: 사용자가 설계를 승인했다. 노트북을 켜 둔 채 퇴근하는 동안 ③ 개발 1~3단계(책 단위 인식률 측정)까지 진행하고, 목표에 못 미치면 멈추고 기록하기로 했다.
+
+## [2026-12-09] develop | TASK-01~08 구현, 책 단위 인식률 중간 측정
+- 변경: versions/v1/tasks.md(새로 만듦), modules/ocr-엔진.md, modules/인식-파이프라인-모듈.md, decisions/ADR-0002(구현 메모), architecture/인식-파이프라인.md, architecture/시스템-구조.md, overview.md, index.md, raw/test-logs/2026-12-09-v1-TEST-04-중간측정.log
+- 메모: 코드는 ~/my_projects/book_catalog(src/book_catalog)에 있고 아직 커밋 전이다. 책 단위 제목 인식률은 72.7%(48/66)로 목표 80%에 못 미친다. 합의한 대로 여기서 멈추고 사용자 결정을 기다린다. 책 분리 방식은 ADR-0002 선택지 A 안에서 union-find를 기울기 보정 1차원 분리로 바꿨다.
