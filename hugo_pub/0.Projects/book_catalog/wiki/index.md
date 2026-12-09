@@ -14,7 +14,7 @@ updated: 2026-12-09
 ## Versions
 | 버전 | 상태 | 요약 |
 |---|---|---|
-| v1 | draft | 책장 사진 → OCR → 중복 필터 → 엑셀 웹 도구. [[versions/v1/requirements\|요구사항]] |
+| v1 | draft | 책장 사진 → OCR → 중복 필터 → 엑셀 웹 도구. [[versions/v1/requirements\|요구사항]] · [[versions/v1/plan\|계획]] · [[versions/v1/test-plan\|검증 계획]] |
 
 ## Research
 - [[OCR-엔진-비교]] — 무료 OCR 4종 표본 비교 (Vision 76%, Paddle 72%, 합치면 81%)
@@ -24,8 +24,15 @@ updated: 2026-12-09
 - [[책등-글자-방향]] — 회전 쓰기, 세워 쌓은 세로쓰기, 짧은 가로쓰기
 
 ## Architecture
+- [[시스템-구조]] — 전체 흐름, 모듈, 확장 교체 지점
+- [[인식-파이프라인]] — 사진 → OCR → 책 분리 → 필드 나누기
+- [[데이터-모델]] — 테이블, 상태, 엑셀 열
 
 ## Decisions
+- [[ADR-0001-OCR-엔진-구성]] — PaddleOCR 기본 + Mac Vision 보조 (proposed)
+- [[ADR-0002-책등-단위-분리]] — 글자 상자 x 군집 (proposed)
+- [[ADR-0003-중복-판정과-반영-시점]] — 3단계 판정 + 시리즈 보호, 확정 후 반영 (proposed)
+- [[ADR-0004-기술-스택과-확장-구조]] — FastAPI, SQLAlchemy, DB 대기열, 빌드 없는 화면 (proposed)
 
 ## Modules
 

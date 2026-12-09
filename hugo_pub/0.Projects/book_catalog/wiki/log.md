@@ -25,3 +25,7 @@ title: Log
 ## [2026-12-09] research | 무료 OCR 엔진 비교 실험
 - 변경: raw/research/2026-12-09-ocr-엔진-비교-실험/ (원본), wiki/research/OCR-엔진-비교.md, wiki/research/표본-사진-정답-목록.md, wiki/concepts/책등-글자-방향.md, index.md, overview.md
 - 메모: 제목 인식률은 Vision 76.1%, PaddleOCR 71.6%, EasyOCR 17.9%, Tesseract 13.4%였고, Vision과 PaddleOCR을 합치면 80.6%다. 이 점수는 책 단위 분리 전의 상한값이다. paddlepaddle 3.0에서는 실패해서 3.3.1로 올렸다. 정답표 `?` 항목은 사용자 확인이 필요하다.
+
+## [2026-12-09] design | v1 설계안 작성
+- 변경: decisions/ADR-0001~0004, architecture/시스템-구조.md, 인식-파이프라인.md, 데이터-모델.md, versions/v1/plan.md, versions/v1/test-plan.md, index.md, overview.md
+- 메모: 사용자가 조사 결과 수준(약 80%)을 받아들였다. 설계는 PaddleOCR과 Vision 병행, x 군집으로 책 분리, 3단계 중복 판정과 확정 후 반영, FastAPI·SQLAlchemy·DB 대기열이다. 승인을 기다린다.
