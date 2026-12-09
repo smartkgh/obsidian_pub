@@ -29,3 +29,7 @@ title: Log
 ## [2026-12-09] design | v1 설계안 작성
 - 변경: decisions/ADR-0001~0004, architecture/시스템-구조.md, 인식-파이프라인.md, 데이터-모델.md, versions/v1/plan.md, versions/v1/test-plan.md, index.md, overview.md
 - 메모: 사용자가 조사 결과 수준(약 80%)을 받아들였다. 설계는 PaddleOCR과 Vision 병행, x 군집으로 책 분리, 3단계 중복 판정과 확정 후 반영, FastAPI·SQLAlchemy·DB 대기열이다. 승인을 기다린다.
+
+## [2026-12-09] design | PostgreSQL 검증 연기, 작업 일시 중단
+- 변경: versions/v1/test-plan.md (TEST-13), decisions/ADR-0004, overview.md("다음에 이어서 할 일")
+- 메모: 사용자 결정으로 PostgreSQL 실제 검증은 인터넷 확장 때 한다. 사용자가 퇴근해서 작업을 멈췄다. ② 설계는 아직 승인 전이다.
