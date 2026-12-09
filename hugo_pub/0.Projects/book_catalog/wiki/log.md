@@ -45,3 +45,7 @@ title: Log
 ## [2026-12-09] requirements | REQ-003 인식률 목표 변경 (80% → 70%)
 - 변경: versions/v1/requirements.md (변경 표에 REQ-003, REQ-004 추가), versions/v1/test-plan.md (TEST-04 기준), overview.md
 - 메모: 사용자가 현재 인식률(72.7%)을 받아들였다. 인식 뒤 목록을 보는 화면을 원한다고 명시했다(REQ-004 검토 화면 + 전체 목록 화면). TASK-09부터 다시 진행한다.
+
+## [2026-12-09] develop | TASK-09~15 구현 완료 (중복 판정, 대기열, API, 화면, 엑셀, README, 테스트)
+- 변경: versions/v1/tasks.md(status done), modules/중복-판정.md, modules/웹-앱.md(새로 만듦), decisions/ADR-0003(구현 메모: 같은 사진 보호), index.md, overview.md
+- 메모: 자동 테스트 87개가 통과했다. 실제 OCR 처음부터 끝까지 확인: 4장을 약 2분 40초에 처리해 고유 도서 75.0%, 확정 63권, 엑셀까지 받았다. 실제 실행에서 찾은 문제 6건을 고쳤다(tasks.md 진행 메모). 코드는 아직 커밋 전이다. ④ 검증은 승인을 기다린다.
