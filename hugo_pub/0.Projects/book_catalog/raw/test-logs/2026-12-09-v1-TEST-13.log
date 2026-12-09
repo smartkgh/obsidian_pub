@@ -1,0 +1,33 @@
+# TEST-13 확장 구조 코드 검토 — 2026-12-09 22:17
+## 1. 인터페이스 4개
+src/book_catalog/ocr/base.py:34:class OcrEngine(Protocol):
+src/book_catalog/storage/__init__.py:9:class FileStorage(Protocol):
+src/book_catalog/jobs/__init__.py:22:class JobQueue(Protocol):
+DB: SQLAlchemy URL 설정(database_url) + Alembic 마이그레이션
+src/book_catalog/config.py:30:    database_url: str = f"sqlite:///{PROJECT_ROOT / 'data' / 'catalog.db'}"
+src/book_catalog/config.py:46:    s.database_url = raw.get("database_url", s.database_url)
+src/book_catalog/db/session.py:6:from sqlalchemy import create_engine, event
+src/book_catalog/db/session.py:13:    if url.startswith("sqlite"):
+src/book_catalog/db/session.py:18:    engine = create_engine(url, **kwargs)
+src/book_catalog/db/session.py:19:    if url.startswith("sqlite"):
+
+## 2. SQLite 전용 문법·함수 검색 (src/, migrations 포함)
+src/book_catalog/config.py:45:    raw = tomllib.loads(path.read_text(encoding="utf-8"))
+src/book_catalog/excel/__init__.py:54:    return f"{prefix}_{datetime.now().strftime('%Y%m%d_%H%M')}.xlsx"
+src/book_catalog/db/models.py:3:SQLite 와 PostgreSQL 에서 같이 동작하도록 DB 고유 타입·함수를 쓰지 않는다 (REQ-009).
+src/book_catalog/db/session.py:13:    if url.startswith("sqlite"):
+src/book_catalog/db/session.py:19:    if url.startswith("sqlite"):
+src/book_catalog/db/session.py:21:        def _pragma(dbapi_conn, _):  # 워커 스레드와 API 가 함께 쓰므로 WAL
+src/book_catalog/db/session.py:23:            cur.execute("PRAGMA journal_mode=WAL")
+src/book_catalog/db/session.py:24:            cur.execute("PRAGMA foreign_keys=ON")
+src/book_catalog/db/migrations/env.py:16:                      render_as_batch=url.startswith("sqlite"))
+src/book_catalog/db/migrations/env.py:26:                          render_as_batch=url.startswith("sqlite"))
+src/book_catalog/db/migrations/versions/0001_initial_schema.py:33:    sa.Column('source_photos', sa.Text(), nullable=False),
+src/book_catalog/db/migrations/versions/0001_initial_schema.py:48:    sa.Column('error', sa.Text(), nullable=False),
+src/book_catalog/db/migrations/versions/0001_initial_schema.py:78:    sa.Column('error', sa.Text(), nullable=False),
+src/book_catalog/db/migrations/versions/0001_initial_schema.py:95:    sa.Column('raw_text', sa.Text(), nullable=False),
+src/book_catalog/api/app.py:55:    engine = make_engine(settings.database_url)  # SQLite 파일 폴더를 먼저 만든다
+--- 해석은 wiki/versions/v1/verification.md 참고
+
+## 3. 비고
+PostgreSQL 실제 접속 테스트는 사용자 결정(2026-12-09)으로 인터넷 확장 때로 미룸

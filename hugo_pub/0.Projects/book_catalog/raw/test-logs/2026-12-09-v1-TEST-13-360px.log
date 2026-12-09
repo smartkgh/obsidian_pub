@@ -1,0 +1,4 @@
+# TEST-13 360px 폭 화면 확인 (헤드리스 Chrome, 모바일 에뮬레이션 360×740) — 2026-12-09 22:21
+사진 올리기 화면: document.scrollWidth / innerWidth = 360/360 (가로 넘침 없음)
+검토 화면(#review/1): document.scrollWidth / innerWidth = 360/360 (표는 칸 안에서 가로 스크롤)
+스크린샷: raw/assets/2026-12-09-v1-TEST-13-360px-올리기.png, raw/assets/2026-12-09-v1-TEST-13-360px-검토.png

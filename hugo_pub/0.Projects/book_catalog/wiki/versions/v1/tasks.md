@@ -31,6 +31,7 @@ updated: 2026-12-09
 | [x] | TASK-13 | 엑셀 내보내기(필터)·가져오기 | REQ-006, REQ-007, REQ-008 | `src/book_catalog/excel/` | |
 | [x] | TASK-14 | README, 실행 명령 | REQ-010 | `README.md`, `config.example.toml`, `main.py` | |
 | [x] | TASK-15 | 자동 테스트(pytest) | 전체 | `tests/` (87개) | |
+| [x] | TASK-16 | 같은 와이파이 휴대폰 접속(`--lan`, 휴대폰 주소 출력·화면 안내), 카메라로 찍기 버튼, HEIC 사진 지원 | REQ-011 | `src/book_catalog/main.py`, `netinfo.py`, `pipeline/orient.py`, `api/app.py`, `web/` | ADR-0005 |
 
 ## 진행 메모
 - 2026-12-09: 설계 승인. 사용자가 퇴근한 동안 TASK-01~08까지 진행하기로 했다.

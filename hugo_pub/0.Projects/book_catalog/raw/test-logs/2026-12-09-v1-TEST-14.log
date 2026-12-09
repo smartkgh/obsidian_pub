@@ -1,0 +1,27 @@
+# TEST-14 깨끗한 폴더에서 README대로 설치·실행 — 2026-12-09 22:17
+# 복사본: .venv, data, bench/out, .git, config.toml 제외. uv 캐시(~/.cache/uv)는 그대로 씀
+README.md
+bench
+config.example.toml
+pyproject.toml
+src
+tests
+uv.lock
+$ uv sync
+ + wcwidth==0.9.6
+ + websockets==17.4
+ + yarl==1.25.1
+real 0.52
+user 0.04
+sys 0.37
+$ uv run book-catalog
+  책장 카탈로그: http://localhost:8000
+$ curl http://localhost:8000/
+HTTP 200 (0.001181s)
+[]  ← /api/books
+{"lan_urls":[]}  ← /api/info
+data 폴더:
+catalog.db
+catalog.db-shm
+catalog.db-wal
+photos
