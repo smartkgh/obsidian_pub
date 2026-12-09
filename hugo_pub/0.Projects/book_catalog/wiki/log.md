@@ -41,3 +41,7 @@ title: Log
 ## [2026-12-09] develop | TASK-01~08 구현, 책 단위 인식률 중간 측정
 - 변경: versions/v1/tasks.md(새로 만듦), modules/ocr-엔진.md, modules/인식-파이프라인-모듈.md, decisions/ADR-0002(구현 메모), architecture/인식-파이프라인.md, architecture/시스템-구조.md, overview.md, index.md, raw/test-logs/2026-12-09-v1-TEST-04-중간측정.log
 - 메모: 코드는 ~/my_projects/book_catalog(src/book_catalog)에 있고 아직 커밋 전이다. 책 단위 제목 인식률은 72.7%(48/66)로 목표 80%에 못 미친다. 합의한 대로 여기서 멈추고 사용자 결정을 기다린다. 책 분리 방식은 ADR-0002 선택지 A 안에서 union-find를 기울기 보정 1차원 분리로 바꿨다.
+
+## [2026-12-09] requirements | REQ-003 인식률 목표 변경 (80% → 70%)
+- 변경: versions/v1/requirements.md (변경 표에 REQ-003, REQ-004 추가), versions/v1/test-plan.md (TEST-04 기준), overview.md
+- 메모: 사용자가 현재 인식률(72.7%)을 받아들였다. 인식 뒤 목록을 보는 화면을 원한다고 명시했다(REQ-004 검토 화면 + 전체 목록 화면). TASK-09부터 다시 진행한다.
