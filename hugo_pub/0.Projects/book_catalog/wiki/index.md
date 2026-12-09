@@ -1,7 +1,7 @@
 ---
 type: index
 title: Index
-updated: 2026-11-25
+updated: 2026-12-09
 ---
 
 # Index
@@ -14,7 +14,7 @@ updated: 2026-11-25
 ## Versions
 | 버전 | 상태 | 요약 |
 |---|---|---|
-| v1 | draft | |
+| v1 | draft | 책장 사진 → OCR → 중복 필터 → 엑셀 웹 도구. [[versions/v1/requirements\|요구사항]] |
 
 ## Research
 
