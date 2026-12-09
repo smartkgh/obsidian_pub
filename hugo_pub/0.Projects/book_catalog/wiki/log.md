@@ -53,3 +53,11 @@ title: Log
 ## [2026-12-09] requirements | REQ-011 추가 (같은 와이파이 휴대폰 접속)
 - 변경: versions/v1/requirements.md (REQ-011, 범위), decisions/ADR-0005(새로 만듦), versions/v1/tasks.md (TASK-16), versions/v1/test-plan.md (TEST-15), index.md
 - 메모: 사용자 요청. 로그인이 없으므로 `--lan` 옵션을 줄 때만 네트워크에 연다. 사용자가 ④ 검증 진행을 승인했고, git 커밋은 하지 말라고 했다.
+
+## [2026-12-09] develop | TASK-16 완료 (같은 와이파이 휴대폰 접속, 카메라 버튼, HEIC)
+- 변경: versions/v1/tasks.md (TASK-16 완료, status done), modules/웹-앱.md
+- 메모: `uv run book-catalog --lan` 으로 실행하면 휴대폰 주소를 터미널과 화면에 보여 준다. 터치 기기에서는 "카메라로 찍기" 버튼으로 한 장씩 찍어 모은다. 자동 테스트는 88개. 화면 확인 중 `hidden` 속성이 CSS에 덮이는 문제를 찾아 고쳤다.
+
+## [2026-12-09] verify | v1 검증 (TEST-01~15)
+- 변경: versions/v1/verification.md (새로 만듦), index.md, raw/test-logs/2026-12-09-v1-TEST-*.log 9개, raw/assets/2026-12-09-v1-TEST-*.png 4개
+- 메모: 통과 13, 부분 통과 1(TEST-07, OCR이 한 권을 못 읽음), 실패 1(TEST-09). TEST-09는 중복 판정 결함이다: 한 업로드의 여러 행이 기존 책 하나에 함께 붙을 수 있어, 제목이 같게 읽힌 책 2권 중 1권의 중복 횟수가 오르지 않았다. 설계 변경(ADR-0003)이 필요해 사용자 결정을 기다린다. TEST-11(Excel 앱)과 TEST-15(실제 휴대폰)는 사용자 수동 확인이 남았다. TEST-13 로그는 처음 만들 때 셸 glob 오류로 검색이 비어 있어서, 만든 직후 같은 이름으로 다시 썼다. git 커밋은 하지 않았다(사용자 요청).

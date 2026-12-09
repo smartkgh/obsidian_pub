@@ -14,7 +14,7 @@ updated: 2026-12-09
 ## Versions
 | 버전 | 상태 | 요약 |
 |---|---|---|
-| v1 | in-progress | 책장 사진 → OCR → 중복 필터 → 엑셀 웹 도구. [[versions/v1/requirements\|요구사항]] · [[versions/v1/plan\|계획]] · [[versions/v1/test-plan\|검증 계획]] · [[versions/v1/tasks\|작업 목록]] |
+| v1 | in-progress | 책장 사진 → OCR → 중복 필터 → 엑셀 웹 도구. [[versions/v1/requirements\|요구사항]] · [[versions/v1/plan\|계획]] · [[versions/v1/test-plan\|검증 계획]] · [[versions/v1/tasks\|작업 목록]] · [[versions/v1/verification\|검증 결과]] |
 
 ## Research
 - [[OCR-엔진-비교]] — 무료 OCR 4종 표본 비교 (Vision 76%, Paddle 72%, 합치면 81%)
