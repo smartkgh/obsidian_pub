@@ -3,7 +3,7 @@ type: requirements
 title: v1 요구사항
 aliases:
   - "v1 요구사항"
-status: draft
+status: in-progress
 version: v1
 base: 없음
 tags: [웹앱, 폰트, 이미지생성]

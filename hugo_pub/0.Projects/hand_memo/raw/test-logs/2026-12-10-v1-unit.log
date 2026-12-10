@@ -1,0 +1,8 @@
+ ✓ tests/text-fit.test.ts (6 tests) 6ms
+ ✓ tests/presets.test.ts (8 tests) 2ms
+
+ Test Files  3 passed (3)
+      Tests  22 passed (22)
+   Start at  17:54:58
+   Duration  178ms (transform 37ms, setup 0ms, collect 54ms, tests 9ms, environment 0ms, prepare 113ms)
+

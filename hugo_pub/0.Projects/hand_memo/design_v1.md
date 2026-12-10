@@ -68,7 +68,7 @@ updated: "2026-12-10"
 | PDF | jsPDF | print CSS, 서버 PDF | 클라이언트 생성, 규격 mm 지정 |
 | 폰트 | 교보손글씨2019 TTF 원본 `@font-face` | woff2 변환 | 라이선스 "포맷 변경 금지" ([[ADR-0004-폰트-원본TTF-자체호스팅]]) |
 | 상태 | 자체 store + localStorage | zustand, redux | 화면 1개, 상태 단순 (REQ-011) |
-| 배경 검색 | Unsplash 1차 + Pexels 폴백 | Pixabay | 품질·CORS·라이선스 균형 ([[ADR-0003-배경-소스-하이브리드]]) |
+| 배경 검색 | Wikimedia Commons 기본(무키) + Unsplash/Pexels 키 우선 | Pixabay | 키 없이도 동작 + 품질 옵션 ([[ADR-0003-배경-소스-하이브리드]]) |
 | 테스트 | Vitest + Playwright | Jest, Cypress | Vite 네이티브, E2E 다운로드 검증 |
 | 배포 | Cloudflare Pages + Workers | Vercel | 무료·무제한 대역폭 |
 
@@ -189,7 +189,7 @@ render(doc):
 |---|---|---|
 | 기본 라이브러리 | 자체 제작 30종 (SVG 그라데이션·수채화·종이질감·꽃·하늘) | 번들 포함, 오프라인 |
 | 절차적 | 시드 기반 그라데이션+노이즈+브러시 | 새로고침마다 다른 변형 |
-| 키워드 검색 | Worker → Unsplash(search/photos), 실패 시 Pexels | 한→영 사전 40~60개, `cross/church/christmas/...`, 크레딧 표시 |
+| 키워드 검색 | Worker → Unsplash(키 있으면) → Pexels(키 있으면) → Wikimedia Commons(기본) | 한→영 사전 47개, `cross/church/christmas/...`, 크레딧 자동 표시, User-Agent 필수 |
 | 내 사진 | `<input type="file">` → createImageBitmap, EXIF 회전 보정 | 5MB 제한, 자동 리사이즈 |
 
 - 검색 이미지는 `crossorigin="anonymous"`로 로드(CORS) → 실패 시 Worker 바이너리 프록시 경유 (canvas taint 회피)

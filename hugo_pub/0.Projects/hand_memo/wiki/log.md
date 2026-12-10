@@ -33,3 +33,7 @@ title: Log
 ## [2026-12-10] design | ②설계 — 설계안·ADR 4건·계획·검증계획
 - 변경: design_v1.md(루트), wiki/architecture/시스템-아키텍처.md, wiki/decisions/ADR-0001~0004, wiki/versions/v1/plan.md, wiki/versions/v1/test-plan.md, wiki/index.md
 - 메모: 앱구조 A안(정적 SPA+Cloudflare Worker), Canvas 2D+jsPDF, 배경 4소스 하이브리드(AI는 v2), 폰트 원본 TTF 자체 호스팅. 템플릿 9조합. TEST-01~18. 사용자 승인 대기.
+
+## [2026-12-10] develop | ③개발 — M1~M6 구현 완료
+- 변경: `~/my_projects/hand_memo` 전체, wiki/versions/v1/tasks.md, wiki/modules/모듈-구성.md, wiki/index.md, wiki/overview.md, ADR-0003(구현 메모), raw/test-logs/2026-12-10-v1-unit.log
+- 메모: ADR 4건 accepted. `tsc` 0 errors · Vitest 22/22 · build 성공. 브라우저 검증: 카테고리/규격 전환, 검색 24건+크레딧, 사진 배경 자동 대비 4.83:1, 밤하늘 16.89:1, PNG 2.0MB/JPG 122KB/PDF 229KB 다운로드 확인. Openverse 401 → Wikimedia 기본으로 교체. 남은 일: TASK-16(E2E), TASK-17(교보문고 확인), TASK-18(배포).

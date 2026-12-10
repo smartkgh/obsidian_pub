@@ -14,7 +14,7 @@ updated: 2026-11-25
 ## Versions
 | 버전 | 상태 | 요약 |
 |---|---|---|
-| v1 | draft | 설계 완료, 승인 대기 — [[v1 요구사항]] · [[v1 계획]] · [[v1 검증 계획]] |
+| v1 | in-progress | 개발 완료(M1~M6), 검증 진행 — [[v1 요구사항]] · [[v1 계획]] · [[v1 작업 목록]] · [[v1 검증 계획]] |
 
 ## Research
 - [[교보손글씨-2019-라이선스]] — 폰트 사용 범위·금지 조항 (REQ-003, REQ-012)
@@ -27,11 +27,12 @@ updated: 2026-11-25
 - [[시스템-아키텍처]] — 정적 SPA + Worker 구조, 렌더 파이프라인
 
 ## Decisions
-- [[ADR-0001-앱-구조-정적SPA-워커]] — proposed
-- [[ADR-0002-렌더링-Canvas2D-jsPDF]] — proposed
-- [[ADR-0003-배경-소스-하이브리드]] — proposed
-- [[ADR-0004-폰트-원본TTF-자체호스팅]] — proposed
+- [[ADR-0001-앱-구조-정적SPA-워커]] — accepted
+- [[ADR-0002-렌더링-Canvas2D-jsPDF]] — accepted
+- [[ADR-0003-배경-소스-하이브리드]] — accepted
+- [[ADR-0004-폰트-원본TTF-자체호스팅]] — accepted
 
 ## Modules
+- [[모듈-구성]] — 구현된 모듈 표·검증된 동작·알려진 제약
 
 ## Queries
