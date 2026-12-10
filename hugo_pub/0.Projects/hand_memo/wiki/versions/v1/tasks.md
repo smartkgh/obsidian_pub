@@ -35,8 +35,8 @@ updated: "2026-12-10"
 | [x] | TASK-14 | 로컬 저장·복원 (localStorage) | REQ-011 | `src/store.ts` | M5 |
 | [x] | TASK-15 | 단위 테스트 22개 (맞춤·대비·해상도) | REQ-004, 007, 016 | `tests/*.test.ts` | M6 |
 | [ ] | TASK-16 | Playwright E2E (다운로드·375px 뷰포트) | REQ-010, 013 | `tests/e2e` | 미착수 |
-| [ ] | TASK-17 | 교보문고 라이선스 확인 후 ADR-0004 기록 | REQ-012 | — | 배포 전 필수 |
-| [ ] | TASK-18 | Cloudflare Pages + Worker 배포 | — | — | 계정 필요 |
+| [ ] | TASK-17 | 교보문고 라이선스 확인 후 ADR-0004 기록 | REQ-012 | — | 공식 TTF 반영은 완료, 문의만 남음 |
+| [x] | TASK-18 | Cloudflare Pages + Functions 배포 | — | `functions/api/*`, `package.json` deploy | https://hand-memo.pages.dev |
 
 ## 진행 메모
 - 2026-12-10: M1~M6 핵심 구현 완료. `tsc` 0 errors, Vitest 22/22 통과, `vite build` 성공.

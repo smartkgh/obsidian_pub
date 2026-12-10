@@ -37,3 +37,7 @@ title: Log
 ## [2026-12-10] develop | ③개발 — M1~M6 구현 완료
 - 변경: `~/my_projects/hand_memo` 전체, wiki/versions/v1/tasks.md, wiki/modules/모듈-구성.md, wiki/index.md, wiki/overview.md, ADR-0003(구현 메모), raw/test-logs/2026-12-10-v1-unit.log
 - 메모: ADR 4건 accepted. `tsc` 0 errors · Vitest 22/22 · build 성공. 브라우저 검증: 카테고리/규격 전환, 검색 24건+크레딧, 사진 배경 자동 대비 4.83:1, 밤하늘 16.89:1, PNG 2.0MB/JPG 122KB/PDF 229KB 다운로드 확인. Openverse 401 → Wikimedia 기본으로 교체. 남은 일: TASK-16(E2E), TASK-17(교보문고 확인), TASK-18(배포).
+
+## [2026-12-10] develop | 운영 배포 — Cloudflare Pages
+- 변경: `functions/api/backgrounds.ts`, `functions/api/image.ts`, `package.json`(deploy 스크립트), `public/fonts/KyoboHandwriting2019.ttf`, `.env`/`.env.example`, wiki/modules/모듈-구성.md, wiki/versions/v1/tasks.md, ADR-0004
+- 메모: https://hand-memo.pages.dev 배포 (프로젝트 hand-memo, TASK-18 완료). 공식 TTF 반영(7.4MB→전송 1.46MB). UNSPLASH_ACCESS_KEY Pages 시크릿 등록 → 운영 검색 24건 전부 Unsplash. 폰 접속 확인 가능.
