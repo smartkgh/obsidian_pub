@@ -17,3 +17,19 @@ title: Log
 ## [2026-12-10] research | ①조사 — 폰트 라이선스·배경 방식·렌더링 기술
 - 변경: raw/research/2026-12-10-교보손글씨-2019-라이선스.md, wiki/research/교보손글씨-2019-라이선스.md, wiki/research/배경-이미지-생성-방식-비교.md, wiki/research/웹-렌더링-기술-비교.md, wiki/index.md, wiki/overview.md
 - 메모: 폰트는 웹·서버 임베딩 허용 확인(변환·재배포는 금지 → 원본 TTF 자체 호스팅). 배경은 큐레이션+절차적+업로드 기본, AI 생성은 서버 프록시 옵션 권장. 렌더링은 Canvas 2D+jsPDF 권장.
+
+## [2026-12-10] requirements | REQ-013·014 추가 (사용자 승인)
+- 변경: wiki/versions/v1/requirements.md
+- 메모: REQ-013 공유용 프리셋(카톡·문자·SNS), REQ-014 메시지 카테고리(QT/안내장/일반메모). Q3 해소.
+
+## [2026-12-10] requirements | REQ-015 추가 (배경 키워드 검색)
+- 변경: wiki/versions/v1/requirements.md, wiki/research/배경-이미지-생성-방식-비교.md (E안 추가)
+- 메모: Unsplash/Pexels/Pixabay 검색으로 배경 선택. 한→영 키워드 매핑, 키 보호용 서버리스 프록시, Canvas taint 대응 필요.
+
+## [2026-12-10] requirements | REQ-016 추가 (가독성 보장)
+- 변경: wiki/versions/v1/requirements.md
+- 메모: 자동 대비(상대휘도→글씨색·스크림, 4.5:1) + 수동 조정. 열린 질문 Q1~Q7 정리(해소 4건, 설계 제안 3건).
+
+## [2026-12-10] design | ②설계 — 설계안·ADR 4건·계획·검증계획
+- 변경: design_v1.md(루트), wiki/architecture/시스템-아키텍처.md, wiki/decisions/ADR-0001~0004, wiki/versions/v1/plan.md, wiki/versions/v1/test-plan.md, wiki/index.md
+- 메모: 앱구조 A안(정적 SPA+Cloudflare Worker), Canvas 2D+jsPDF, 배경 4소스 하이브리드(AI는 v2), 폰트 원본 TTF 자체 호스팅. 템플릿 9조합. TEST-01~18. 사용자 승인 대기.
